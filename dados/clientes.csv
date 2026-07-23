@@ -1,0 +1,138 @@
+cliente_id,opp_id,conta,segmento,pais,moeda,plano,mrr_valor,mrr_brl,data_inicio,status
+C-0001,O-0001,Prisma Studio,Agências de marketing,Brasil,BRL,Business,790,790.0,2023-07-24 09:00:00,churned
+C-0002,O-0006,Cargo Group,Distribuidoras B2B,Brasil,BRL,Business,1990,1990.0,2023-08-08 10:15:00,ativo
+C-0003,O-0011,Vida Group,Clínicas e serviços de saúde,Portugal,USD,Pro,159,795.0,2023-09-25 16:30:00,ativo
+C-0004,O-0016,Lumen Pro,Agências de marketing,Brasil,BRL,Pro,297,297.0,2023-10-24 10:00:00,ativo
+C-0005,O-0021,Quadra Pro,Imobiliárias,Brasil,BRL,Business,1990,1990.0,2023-11-21 13:15:00,ativo
+C-0006,O-0026,Corte Studio,Consultorias,Brasil,BRL,Pro,790,790.0,2023-12-07 10:15:00,churned
+C-0007,O-0031,Pleno Co.,Clínicas e serviços de saúde,EUA,USD,Business,159,795.0,2024-01-25 11:15:00,ativo
+C-0008,O-0036,Corte Digital,Consultorias,Brasil,BRL,Business,1990,1990.0,2024-02-02 11:15:00,ativo
+C-0009,O-0041,Kernel Prime,Software houses,Brasil,BRL,Starter,297,297.0,2024-03-27 11:30:00,churned
+C-0010,O-0046,Trilho Brasil,Consultorias,Brasil,BRL,Starter,297,297.0,2024-04-08 16:45:00,churned
+C-0011,O-0051,Ateliê Brasil,Escolas/edtechs locais,Brasil,BRL,Starter,297,297.0,2024-05-03 14:00:00,churned
+C-0012,O-0056,Saber Group,Escolas/edtechs locais,Brasil,BRL,Business,790,790.0,2024-06-21 08:30:00,ativo
+C-0013,O-0061,Cargo Inc.,Distribuidoras B2B,EUA,USD,Starter,59,295.0,2024-07-11 17:00:00,churned
+C-0014,O-0066,Ápice Group,Consultorias,Brasil,BRL,Pro,297,297.0,2024-08-13 10:00:00,churned
+C-0015,O-0071,Quadra Inc.,Imobiliárias,EUA,USD,Pro,159,795.0,2024-09-17 15:45:00,churned
+C-0016,O-0076,Frete Hub,E-commerces B2B,Brasil,BRL,Business,1990,1990.0,2024-10-01 08:30:00,ativo
+C-0017,O-0081,Aurora Solutions,Agências de marketing,EUA,USD,Starter,59,295.0,2024-11-19 11:45:00,churned
+C-0018,O-0086,Rota Ventures,Distribuidoras B2B,EUA,USD,Business,159,795.0,2023-07-13 09:30:00,ativo
+C-0019,O-0091,Órbita Prime,Agências de marketing,Brasil,BRL,Starter,297,297.0,2023-08-23 15:00:00,churned
+C-0020,O-0096,Forge Group,Software houses,Brasil,BRL,Starter,297,297.0,2023-09-15 15:00:00,churned
+C-0021,O-0101,Ponte Partners,Distribuidoras B2B,EUA,USD,Starter,59,295.0,2023-10-12 12:00:00,churned
+C-0022,O-0106,Stack Group,Software houses,Brasil,BRL,Starter,297,297.0,2023-11-13 12:30:00,churned
+C-0023,O-0111,Forge Solutions,Software houses,EUA,USD,Business,399,1995.0,2023-12-01 11:00:00,ativo
+C-0024,O-0116,Pacote Digital,E-commerces B2B,Brasil,BRL,Pro,790,790.0,2024-01-25 10:45:00,churned
+C-0025,O-0121,Malha Brasil,E-commerces B2B,Brasil,BRL,Pro,790,790.0,2024-02-20 17:00:00,churned
+C-0026,O-0126,Malha Studio,E-commerces B2B,Brasil,BRL,Starter,297,297.0,2024-03-19 08:00:00,churned
+C-0027,O-0131,Stack Digital,Software houses,Brasil,BRL,Pro,790,790.0,2024-04-24 14:00:00,churned
+C-0028,O-0136,Nexo Group,Consultorias,Portugal,USD,Business,159,795.0,2024-05-07 09:15:00,ativo
+C-0029,O-0141,Eixo Prime,Distribuidoras B2B,Brasil,BRL,Starter,297,297.0,2024-06-10 15:30:00,churned
+C-0030,O-0146,Fachada Hub,Imobiliárias,Brasil,BRL,Starter,297,297.0,2024-07-04 10:00:00,churned
+C-0031,O-0151,Stack Prime,Software houses,Brasil,BRL,Starter,297,297.0,2024-08-12 11:30:00,churned
+C-0032,O-0156,Trama Partners,Escolas/edtechs locais,EUA,USD,Pro,159,795.0,2024-09-25 16:30:00,churned
+C-0033,O-0161,Frete & Cia,E-commerces B2B,Brasil,BRL,Starter,297,297.0,2024-10-04 12:45:00,churned
+C-0034,O-0166,Terreno Hub,Imobiliárias,Brasil,BRL,Business,1990,1990.0,2024-11-25 08:30:00,ativo
+C-0035,O-0171,Nível Ventures,Escolas/edtechs locais,EUA,USD,Business,159,795.0,2023-07-20 14:15:00,churned
+C-0036,O-0176,Frete Digital,E-commerces B2B,Brasil,BRL,Starter,297,297.0,2023-08-18 14:30:00,churned
+C-0037,O-0181,Stack Ventures,Software houses,EUA,USD,Starter,59,295.0,2025-01-03 16:00:00,churned
+C-0038,O-0182,Alicerce Hub,Consultorias,Brasil,BRL,Starter,297,297.0,2025-01-21 12:45:00,churned
+C-0039,O-0192,Cesta & Cia,E-commerces B2B,Brasil,BRL,Pro,790,790.0,2025-02-17 16:30:00,churned
+C-0040,O-0193,Trama Collective,Escolas/edtechs locais,Canadá,USD,Starter,59,295.0,2025-02-11 08:45:00,churned
+C-0041,O-0194,Loop Studio,Software houses,Brasil,BRL,Business,790,790.0,2025-02-18 10:00:00,ativo
+C-0042,O-0209,Solar Hub,Imobiliárias,Brasil,BRL,Pro,790,790.0,2025-03-18 11:15:00,churned
+C-0043,O-0210,Pixel Labs,Software houses,EUA,USD,Starter,59,295.0,2025-03-21 14:15:00,churned
+C-0044,O-0211,Pacote Co.,E-commerces B2B,EUA,USD,Starter,59,295.0,2025-03-11 14:00:00,churned
+C-0045,O-0226,Estoque Co.,E-commerces B2B,EUA,USD,Business,399,1995.0,2025-04-07 10:45:00,ativo
+C-0046,O-0227,Forge Partners,Software houses,EUA,USD,Pro,159,795.0,2025-04-11 17:15:00,ativo
+C-0047,O-0228,Pleno Studio,Clínicas e serviços de saúde,Brasil,BRL,Business,790,790.0,2025-04-18 14:00:00,churned
+C-0048,O-0229,Trama Labs,Escolas/edtechs locais,Canadá,USD,Starter,59,295.0,2025-04-14 09:30:00,churned
+C-0049,O-0248,Quadra Ventures,Imobiliárias,EUA,USD,Business,159,795.0,2025-05-07 09:15:00,ativo
+C-0050,O-0249,Corte Labs,Consultorias,Portugal,USD,Starter,59,295.0,2025-05-12 10:45:00,churned
+C-0051,O-0250,Terreno Ventures,Imobiliárias,EUA,USD,Pro,159,795.0,2025-05-26 14:45:00,ativo
+C-0052,O-0265,Nível Inc.,Escolas/edtechs locais,EUA,USD,Business,159,795.0,2025-06-12 09:45:00,ativo
+C-0053,O-0266,Stack Pro,Software houses,Brasil,BRL,Pro,790,790.0,2025-06-19 17:45:00,ativo
+C-0054,O-0267,Alicerce Inc.,Consultorias,EUA,USD,Business,399,1995.0,2025-06-20 16:45:00,ativo
+C-0055,O-0268,Cesta Digital,E-commerces B2B,Brasil,BRL,Starter,297,297.0,2025-06-27 10:15:00,churned
+C-0056,O-0287,Malha Inc.,E-commerces B2B,Canadá,USD,Business,399,1995.0,2025-07-18 14:00:00,ativo
+C-0057,O-0288,Vida Hub,Clínicas e serviços de saúde,Brasil,BRL,Business,1990,1990.0,2025-07-07 14:15:00,ativo
+C-0058,O-0289,Loop Group,Software houses,Brasil,BRL,Pro,790,790.0,2025-07-23 14:00:00,ativo
+C-0059,O-0304,Loop Pro,Software houses,Brasil,BRL,Starter,297,297.0,2025-08-25 17:00:00,churned
+C-0060,O-0309,Alicerce Group,Consultorias,EUA,USD,Business,159,795.0,2025-09-08 15:00:00,ativo
+C-0061,O-0310,Faro Brasil,Agências de marketing,Brasil,BRL,Starter,297,297.0,2025-09-09 14:45:00,churned
+C-0062,O-0311,Vida Ventures,Clínicas e serviços de saúde,Canadá,USD,Business,399,1995.0,2025-09-24 08:15:00,churned
+C-0063,O-0312,Fluxo Labs,Distribuidoras B2B,EUA,USD,Pro,59,295.0,2025-09-26 13:15:00,churned
+C-0064,O-0331,Stack Hub,Software houses,Brasil,BRL,Pro,790,790.0,2025-10-23 08:15:00,ativo
+C-0065,O-0332,Forge Studio,Software houses,Brasil,BRL,Pro,790,790.0,2025-10-09 16:15:00,ativo
+C-0066,O-0333,Kernel Digital,Software houses,Brasil,BRL,Starter,297,297.0,2025-10-03 10:30:00,ativo
+C-0067,O-0334,Eixo Solutions,Distribuidoras B2B,Canadá,USD,Starter,59,295.0,2025-10-14 17:15:00,churned
+C-0068,O-0335,Cesta Ventures,E-commerces B2B,Portugal,USD,Business,399,1995.0,2025-10-13 16:45:00,ativo
+C-0069,O-0357,Estoque Hub,E-commerces B2B,Brasil,BRL,Starter,297,297.0,2025-11-11 12:15:00,churned
+C-0070,O-0358,Corte & Cia,Consultorias,Brasil,BRL,Starter,297,297.0,2025-11-14 14:30:00,ativo
+C-0071,O-0359,Corte Group,Consultorias,México,USD,Pro,59,295.0,2025-11-26 17:00:00,ativo
+C-0072,O-0360,Sol Group,Clínicas e serviços de saúde,Brasil,BRL,Pro,790,790.0,2025-11-04 12:00:00,ativo
+C-0073,O-0361,Ápice Ventures,Consultorias,EUA,USD,Pro,159,795.0,2025-11-28 14:00:00,ativo
+C-0074,O-0383,Eixo Partners,Distribuidoras B2B,México,USD,Starter,59,295.0,2025-12-03 08:30:00,ativo
+C-0075,O-0384,Bit Pro,Software houses,Brasil,BRL,Pro,790,790.0,2025-12-24 14:15:00,ativo
+C-0076,O-0385,Raiz & Cia,Clínicas e serviços de saúde,Brasil,BRL,Pro,790,790.0,2025-12-02 08:00:00,ativo
+C-0077,O-0386,Solar Solutions,Imobiliárias,Portugal,USD,Starter,59,295.0,2025-12-17 13:00:00,churned
+C-0078,O-0387,Saber Prime,Escolas/edtechs locais,Brasil,BRL,Starter,297,297.0,2025-12-24 09:45:00,ativo
+C-0079,O-0388,Frete Partners,E-commerces B2B,EUA,USD,Pro,159,795.0,2025-12-24 10:15:00,ativo
+C-0080,O-0389,Ápice Studio,Consultorias,Brasil,BRL,Pro,790,790.0,2025-12-04 17:45:00,ativo
+C-0081,O-0390,Lumen Brasil,Agências de marketing,Brasil,BRL,Starter,297,297.0,2025-12-18 16:15:00,ativo
+C-0082,O-0428,Cuidar Pro,Clínicas e serviços de saúde,Brasil,BRL,Starter,297,297.0,2026-01-27 14:30:00,ativo
+C-0083,O-0429,Lumen Solutions,Agências de marketing,EUA,USD,Pro,59,295.0,2026-01-21 13:30:00,ativo
+C-0084,O-0430,Vida Digital,Clínicas e serviços de saúde,Brasil,BRL,Pro,790,790.0,2026-01-01 11:45:00,ativo
+C-0085,O-0431,Cuidar Labs,Clínicas e serviços de saúde,México,USD,Starter,59,295.0,2026-01-28 17:45:00,ativo
+C-0086,O-0432,Prisma Pro,Agências de marketing,Brasil,BRL,Pro,790,790.0,2026-01-08 08:00:00,ativo
+C-0087,O-0433,Nível Brasil,Escolas/edtechs locais,Brasil,BRL,Business,1990,1990.0,2026-01-28 12:45:00,ativo
+C-0088,O-0434,Pixel Brasil,Software houses,Brasil,BRL,Pro,790,790.0,2026-01-22 09:30:00,ativo
+C-0089,O-0435,Bit Hub,Software houses,Brasil,BRL,Starter,297,297.0,2026-01-01 14:15:00,ativo
+C-0090,O-0473,Vitrine Co.,E-commerces B2B,Portugal,USD,Pro,159,795.0,2026-02-05 13:30:00,ativo
+C-0091,O-0474,Eixo Collective,Distribuidoras B2B,Portugal,USD,Pro,159,795.0,2026-02-16 10:00:00,ativo
+C-0092,O-0475,Passo Collective,Escolas/edtechs locais,EUA,USD,Pro,159,795.0,2026-02-13 16:30:00,ativo
+C-0093,O-0476,Vitrine Collective,E-commerces B2B,Portugal,USD,Starter,59,295.0,2026-02-04 13:15:00,ativo
+C-0094,O-0477,Marco Hub,Consultorias,Brasil,BRL,Pro,790,790.0,2026-02-16 16:45:00,ativo
+C-0095,O-0478,Fábrica Collective,Escolas/edtechs locais,México,USD,Starter,59,295.0,2026-02-06 10:15:00,ativo
+C-0096,O-0479,Passo Studio,Escolas/edtechs locais,Brasil,BRL,Starter,297,297.0,2026-02-13 10:15:00,ativo
+C-0097,O-0480,Aurora Digital,Agências de marketing,Brasil,BRL,Business,1990,1990.0,2026-02-13 14:00:00,ativo
+C-0098,O-0481,Frete Prime,E-commerces B2B,Brasil,BRL,Pro,790,790.0,2026-02-03 15:00:00,ativo
+C-0099,O-0521,Quadra Digital,Imobiliárias,Brasil,BRL,Starter,297,297.0,2026-03-03 16:30:00,ativo
+C-0100,O-0522,Corte Prime,Consultorias,Brasil,BRL,Starter,297,297.0,2026-03-24 14:45:00,ativo
+C-0101,O-0523,Corte Ventures,Consultorias,EUA,USD,Pro,159,795.0,2026-03-26 12:15:00,ativo
+C-0102,O-0524,Órbita Collective,Agências de marketing,EUA,USD,Starter,59,295.0,2026-03-26 14:00:00,ativo
+C-0103,O-0525,Ateliê & Cia,Escolas/edtechs locais,Brasil,BRL,Pro,790,790.0,2026-03-09 10:45:00,ativo
+C-0104,O-0526,Terreno Group,Imobiliárias,Brasil,BRL,Pro,790,790.0,2026-03-25 09:15:00,ativo
+C-0105,O-0527,Cuidar Brasil,Clínicas e serviços de saúde,Brasil,BRL,Starter,297,297.0,2026-03-27 14:30:00,ativo
+C-0106,O-0528,Stack Labs,Software houses,México,USD,Starter,59,295.0,2026-03-12 13:30:00,ativo
+C-0107,O-0529,Saber Studio,Escolas/edtechs locais,Brasil,BRL,Business,1990,1990.0,2026-03-25 16:45:00,ativo
+C-0108,O-0569,Vetor Brasil,Agências de marketing,Brasil,BRL,Starter,297,297.0,2026-04-16 13:15:00,ativo
+C-0109,O-0570,Aurora & Cia,Agências de marketing,Brasil,BRL,Pro,790,790.0,2026-04-23 15:00:00,ativo
+C-0110,O-0571,Vasta Partners,Distribuidoras B2B,Portugal,USD,Starter,59,295.0,2026-04-21 08:00:00,ativo
+C-0111,O-0572,Vitrine Pro,E-commerces B2B,Brasil,BRL,Starter,297,297.0,2026-04-09 17:30:00,ativo
+C-0112,O-0573,Praça Partners,Imobiliárias,EUA,USD,Business,59,295.0,2026-04-10 09:30:00,ativo
+C-0113,O-0574,Lar Brasil,Imobiliárias,Brasil,BRL,Starter,297,297.0,2026-04-08 08:15:00,ativo
+C-0114,O-0575,Vida Prime,Clínicas e serviços de saúde,Brasil,BRL,Business,1990,1990.0,2026-04-02 15:15:00,ativo
+C-0115,O-0576,Quadra Prime,Imobiliárias,Brasil,BRL,Business,1990,1990.0,2026-04-22 13:45:00,ativo
+C-0116,O-0577,Órbita Labs,Agências de marketing,México,USD,Starter,59,295.0,2026-04-10 08:00:00,ativo
+C-0117,O-0578,Nexo Ventures,Consultorias,EUA,USD,Business,399,1995.0,2026-04-17 08:45:00,ativo
+C-0118,O-0624,Estoque Solutions,E-commerces B2B,México,USD,Pro,159,795.0,2026-05-27 09:00:00,ativo
+C-0119,O-0625,Âmbar Inc.,Clínicas e serviços de saúde,Portugal,USD,Starter,59,295.0,2026-05-18 11:15:00,ativo
+C-0120,O-0626,Forge Studio 625,Software houses,Brasil,BRL,Starter,297,297.0,2026-05-25 17:00:00,ativo
+C-0121,O-0627,Estoque Labs,E-commerces B2B,México,USD,Business,399,1995.0,2026-05-06 11:15:00,ativo
+C-0122,O-0628,Vitrine Labs,E-commerces B2B,Portugal,USD,Starter,59,295.0,2026-05-27 13:00:00,ativo
+C-0123,O-0629,Ateliê Ventures,Escolas/edtechs locais,EUA,USD,Starter,59,295.0,2026-05-25 16:45:00,ativo
+C-0124,O-0630,Stack Hub 629,Software houses,Brasil,BRL,Starter,297,297.0,2026-05-07 11:45:00,ativo
+C-0125,O-0631,Âmbar Hub 630,Clínicas e serviços de saúde,Brasil,BRL,Starter,297,297.0,2026-05-14 09:45:00,ativo
+C-0126,O-0632,Trilho Labs,Consultorias,EUA,USD,Pro,159,795.0,2026-05-21 09:45:00,ativo
+C-0127,O-0672,Sol Prime 671,Clínicas e serviços de saúde,Brasil,BRL,Starter,297,297.0,2026-06-18 16:45:00,ativo
+C-0128,O-0673,Lumen Hub 672,Agências de marketing,Brasil,BRL,Pro,790,790.0,2026-06-24 09:30:00,ativo
+C-0129,O-0674,Pacote Hub 673,E-commerces B2B,Brasil,BRL,Starter,297,297.0,2026-06-15 10:00:00,ativo
+C-0130,O-0675,Loop Digital 674,Software houses,Brasil,BRL,Starter,297,297.0,2026-06-26 14:00:00,ativo
+C-0131,O-0676,Pixel Ventures,Software houses,EUA,USD,Starter,59,295.0,2026-06-01 14:30:00,ativo
+C-0132,O-0677,Órbita Hub 676,Agências de marketing,Brasil,BRL,Starter,297,297.0,2026-06-11 09:00:00,ativo
+C-0133,O-0678,Trilho Collective,Consultorias,EUA,USD,Pro,159,795.0,2026-06-15 13:45:00,ativo
+C-0134,O-0679,Ponte & Cia,Distribuidoras B2B,Brasil,BRL,Pro,790,790.0,2026-06-18 15:15:00,ativo
+C-0135,O-0680,Vitrine & Cia 679,E-commerces B2B,Brasil,BRL,Business,1990,1990.0,2026-06-12 14:45:00,ativo
+C-0136,O-0681,Fluxo Studio,Distribuidoras B2B,Brasil,BRL,Pro,790,790.0,2026-06-01 11:30:00,ativo
+C-0137,O-0682,Aurora & Cia 681,Agências de marketing,Brasil,BRL,Starter,297,297.0,2026-06-19 09:15:00,ativo

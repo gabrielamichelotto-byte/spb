@@ -1,0 +1,145 @@
+mes,vendedor,papel,quota_tipo,quota_valor
+2025-01,Ana Costa,SDR,sqls,20
+2025-01,Bruno Lima,SDR,sqls,20
+2025-01,Carla Nunes,SDR,sqls,20
+2025-01,Diego Rocha,SDR,sqls,20
+2025-01,Elisa Prado,AE,mrr_novo_brl,9000
+2025-01,Felipe Souza,AE,mrr_novo_brl,9000
+2025-01,Marina Torres,AE,mrr_novo_brl,12000
+2025-01,TIME,TIME,mrr_novo_brl,30000
+2025-02,Ana Costa,SDR,sqls,20
+2025-02,Bruno Lima,SDR,sqls,20
+2025-02,Carla Nunes,SDR,sqls,20
+2025-02,Diego Rocha,SDR,sqls,20
+2025-02,Elisa Prado,AE,mrr_novo_brl,9000
+2025-02,Felipe Souza,AE,mrr_novo_brl,9000
+2025-02,Marina Torres,AE,mrr_novo_brl,12000
+2025-02,TIME,TIME,mrr_novo_brl,30000
+2025-03,Ana Costa,SDR,sqls,20
+2025-03,Bruno Lima,SDR,sqls,20
+2025-03,Carla Nunes,SDR,sqls,20
+2025-03,Diego Rocha,SDR,sqls,20
+2025-03,Elisa Prado,AE,mrr_novo_brl,9000
+2025-03,Felipe Souza,AE,mrr_novo_brl,9000
+2025-03,Marina Torres,AE,mrr_novo_brl,12000
+2025-03,TIME,TIME,mrr_novo_brl,30000
+2025-04,Ana Costa,SDR,sqls,20
+2025-04,Bruno Lima,SDR,sqls,20
+2025-04,Carla Nunes,SDR,sqls,20
+2025-04,Diego Rocha,SDR,sqls,20
+2025-04,Elisa Prado,AE,mrr_novo_brl,9000
+2025-04,Felipe Souza,AE,mrr_novo_brl,9000
+2025-04,Marina Torres,AE,mrr_novo_brl,12000
+2025-04,TIME,TIME,mrr_novo_brl,30000
+2025-05,Ana Costa,SDR,sqls,20
+2025-05,Bruno Lima,SDR,sqls,20
+2025-05,Carla Nunes,SDR,sqls,20
+2025-05,Diego Rocha,SDR,sqls,20
+2025-05,Elisa Prado,AE,mrr_novo_brl,9000
+2025-05,Felipe Souza,AE,mrr_novo_brl,9000
+2025-05,Marina Torres,AE,mrr_novo_brl,12000
+2025-05,TIME,TIME,mrr_novo_brl,30000
+2025-06,Ana Costa,SDR,sqls,20
+2025-06,Bruno Lima,SDR,sqls,20
+2025-06,Carla Nunes,SDR,sqls,20
+2025-06,Diego Rocha,SDR,sqls,20
+2025-06,Elisa Prado,AE,mrr_novo_brl,9000
+2025-06,Felipe Souza,AE,mrr_novo_brl,9000
+2025-06,Marina Torres,AE,mrr_novo_brl,12000
+2025-06,TIME,TIME,mrr_novo_brl,30000
+2025-07,Ana Costa,SDR,sqls,20
+2025-07,Bruno Lima,SDR,sqls,20
+2025-07,Carla Nunes,SDR,sqls,20
+2025-07,Diego Rocha,SDR,sqls,20
+2025-07,Elisa Prado,AE,mrr_novo_brl,9000
+2025-07,Felipe Souza,AE,mrr_novo_brl,9000
+2025-07,Marina Torres,AE,mrr_novo_brl,12000
+2025-07,TIME,TIME,mrr_novo_brl,30000
+2025-08,Ana Costa,SDR,sqls,20
+2025-08,Bruno Lima,SDR,sqls,20
+2025-08,Carla Nunes,SDR,sqls,20
+2025-08,Diego Rocha,SDR,sqls,20
+2025-08,Elisa Prado,AE,mrr_novo_brl,9000
+2025-08,Felipe Souza,AE,mrr_novo_brl,9000
+2025-08,Marina Torres,AE,mrr_novo_brl,12000
+2025-08,TIME,TIME,mrr_novo_brl,30000
+2025-09,Ana Costa,SDR,sqls,20
+2025-09,Bruno Lima,SDR,sqls,20
+2025-09,Carla Nunes,SDR,sqls,20
+2025-09,Diego Rocha,SDR,sqls,20
+2025-09,Elisa Prado,AE,mrr_novo_brl,9000
+2025-09,Felipe Souza,AE,mrr_novo_brl,9000
+2025-09,Marina Torres,AE,mrr_novo_brl,12000
+2025-09,TIME,TIME,mrr_novo_brl,30000
+2025-10,Ana Costa,SDR,sqls,20
+2025-10,Bruno Lima,SDR,sqls,20
+2025-10,Carla Nunes,SDR,sqls,20
+2025-10,Diego Rocha,SDR,sqls,20
+2025-10,Elisa Prado,AE,mrr_novo_brl,9000
+2025-10,Felipe Souza,AE,mrr_novo_brl,9000
+2025-10,Marina Torres,AE,mrr_novo_brl,12000
+2025-10,TIME,TIME,mrr_novo_brl,30000
+2025-11,Ana Costa,SDR,sqls,20
+2025-11,Bruno Lima,SDR,sqls,20
+2025-11,Carla Nunes,SDR,sqls,20
+2025-11,Diego Rocha,SDR,sqls,20
+2025-11,Elisa Prado,AE,mrr_novo_brl,9000
+2025-11,Felipe Souza,AE,mrr_novo_brl,9000
+2025-11,Marina Torres,AE,mrr_novo_brl,12000
+2025-11,TIME,TIME,mrr_novo_brl,30000
+2025-12,Ana Costa,SDR,sqls,20
+2025-12,Bruno Lima,SDR,sqls,20
+2025-12,Carla Nunes,SDR,sqls,20
+2025-12,Diego Rocha,SDR,sqls,20
+2025-12,Elisa Prado,AE,mrr_novo_brl,9000
+2025-12,Felipe Souza,AE,mrr_novo_brl,9000
+2025-12,Marina Torres,AE,mrr_novo_brl,12000
+2025-12,TIME,TIME,mrr_novo_brl,30000
+2026-01,Ana Costa,SDR,sqls,20
+2026-01,Bruno Lima,SDR,sqls,20
+2026-01,Carla Nunes,SDR,sqls,20
+2026-01,Diego Rocha,SDR,sqls,20
+2026-01,Elisa Prado,AE,mrr_novo_brl,9000
+2026-01,Felipe Souza,AE,mrr_novo_brl,9000
+2026-01,Marina Torres,AE,mrr_novo_brl,12000
+2026-01,TIME,TIME,mrr_novo_brl,30000
+2026-02,Ana Costa,SDR,sqls,20
+2026-02,Bruno Lima,SDR,sqls,20
+2026-02,Carla Nunes,SDR,sqls,20
+2026-02,Diego Rocha,SDR,sqls,20
+2026-02,Elisa Prado,AE,mrr_novo_brl,9000
+2026-02,Felipe Souza,AE,mrr_novo_brl,9000
+2026-02,Marina Torres,AE,mrr_novo_brl,12000
+2026-02,TIME,TIME,mrr_novo_brl,30000
+2026-03,Ana Costa,SDR,sqls,20
+2026-03,Bruno Lima,SDR,sqls,20
+2026-03,Carla Nunes,SDR,sqls,20
+2026-03,Diego Rocha,SDR,sqls,20
+2026-03,Elisa Prado,AE,mrr_novo_brl,9000
+2026-03,Felipe Souza,AE,mrr_novo_brl,9000
+2026-03,Marina Torres,AE,mrr_novo_brl,12000
+2026-03,TIME,TIME,mrr_novo_brl,30000
+2026-04,Ana Costa,SDR,sqls,20
+2026-04,Bruno Lima,SDR,sqls,20
+2026-04,Carla Nunes,SDR,sqls,20
+2026-04,Diego Rocha,SDR,sqls,20
+2026-04,Elisa Prado,AE,mrr_novo_brl,9000
+2026-04,Felipe Souza,AE,mrr_novo_brl,9000
+2026-04,Marina Torres,AE,mrr_novo_brl,12000
+2026-04,TIME,TIME,mrr_novo_brl,30000
+2026-05,Ana Costa,SDR,sqls,20
+2026-05,Bruno Lima,SDR,sqls,20
+2026-05,Carla Nunes,SDR,sqls,20
+2026-05,Diego Rocha,SDR,sqls,20
+2026-05,Elisa Prado,AE,mrr_novo_brl,9000
+2026-05,Felipe Souza,AE,mrr_novo_brl,9000
+2026-05,Marina Torres,AE,mrr_novo_brl,12000
+2026-05,TIME,TIME,mrr_novo_brl,30000
+2026-06,Ana Costa,SDR,sqls,20
+2026-06,Bruno Lima,SDR,sqls,20
+2026-06,Carla Nunes,SDR,sqls,20
+2026-06,Diego Rocha,SDR,sqls,20
+2026-06,Elisa Prado,AE,mrr_novo_brl,9000
+2026-06,Felipe Souza,AE,mrr_novo_brl,9000
+2026-06,Marina Torres,AE,mrr_novo_brl,12000
+2026-06,TIME,TIME,mrr_novo_brl,30000

@@ -1,0 +1,145 @@
+mes,segmento,indice_demanda,ticket_medio_brl,indice_aquecimento
+2025-01,Agências de marketing,27,981.65,37
+2025-01,Consultorias,42,1675.81,33
+2025-01,Distribuidoras B2B,35,1711.38,36
+2025-01,Escolas/edtechs locais,37,939.44,38
+2025-01,Clínicas e serviços de saúde,36,1278.79,39
+2025-01,Imobiliárias,30,1169.46,31
+2025-01,Software houses,35,1325.49,38
+2025-01,E-commerces B2B,48,918.66,51
+2025-02,Agências de marketing,42,1152.45,51
+2025-02,Consultorias,60,1069.02,57
+2025-02,Distribuidoras B2B,46,1531.46,52
+2025-02,Escolas/edtechs locais,52,1565.68,43
+2025-02,Clínicas e serviços de saúde,58,806.69,58
+2025-02,Imobiliárias,43,1620.96,39
+2025-02,Software houses,44,1639.39,47
+2025-02,E-commerces B2B,69,737.32,77
+2025-03,Agências de marketing,54,924.14,61
+2025-03,Consultorias,75,1530.05,74
+2025-03,Distribuidoras B2B,60,931.18,65
+2025-03,Escolas/edtechs locais,62,1562.0,53
+2025-03,Clínicas e serviços de saúde,68,1786.84,74
+2025-03,Imobiliárias,58,943.89,55
+2025-03,Software houses,55,1720.71,49
+2025-03,E-commerces B2B,82,1481.08,80
+2025-04,Agências de marketing,58,1584.28,64
+2025-04,Consultorias,72,1106.32,65
+2025-04,Distribuidoras B2B,59,1038.41,55
+2025-04,Escolas/edtechs locais,69,781.25,79
+2025-04,Clínicas e serviços de saúde,64,1102.09,54
+2025-04,Imobiliárias,58,987.89,53
+2025-04,Software houses,48,734.15,50
+2025-04,E-commerces B2B,80,1088.72,83
+2025-05,Agências de marketing,55,596.35,45
+2025-05,Consultorias,72,607.77,70
+2025-05,Distribuidoras B2B,54,573.69,54
+2025-05,Escolas/edtechs locais,66,1534.09,61
+2025-05,Clínicas e serviços de saúde,68,777.78,76
+2025-05,Imobiliárias,59,1206.93,65
+2025-05,Software houses,52,1454.34,49
+2025-05,E-commerces B2B,83,1645.75,79
+2025-06,Agências de marketing,42,1591.39,35
+2025-06,Consultorias,57,1554.58,57
+2025-06,Distribuidoras B2B,53,1774.41,57
+2025-06,Escolas/edtechs locais,52,866.57,49
+2025-06,Clínicas e serviços de saúde,56,1578.15,53
+2025-06,Imobiliárias,50,583.86,54
+2025-06,Software houses,46,1460.83,41
+2025-06,E-commerces B2B,69,596.2,68
+2025-07,Agências de marketing,44,702.33,36
+2025-07,Consultorias,54,1536.48,48
+2025-07,Distribuidoras B2B,47,1440.64,51
+2025-07,Escolas/edtechs locais,56,1751.62,49
+2025-07,Clínicas e serviços de saúde,58,773.04,51
+2025-07,Imobiliárias,45,1750.87,36
+2025-07,Software houses,48,1493.49,47
+2025-07,E-commerces B2B,62,939.97,67
+2025-08,Agências de marketing,50,1457.58,57
+2025-08,Consultorias,74,726.97,64
+2025-08,Distribuidoras B2B,57,685.69,62
+2025-08,Escolas/edtechs locais,61,1783.29,59
+2025-08,Clínicas e serviços de saúde,68,1536.03,72
+2025-08,Imobiliárias,59,939.84,56
+2025-08,Software houses,52,1263.77,52
+2025-08,E-commerces B2B,84,624.96,87
+2025-09,Agências de marketing,54,1500.57,54
+2025-09,Consultorias,69,638.47,78
+2025-09,Distribuidoras B2B,54,1387.49,54
+2025-09,Escolas/edtechs locais,65,1453.52,70
+2025-09,Clínicas e serviços de saúde,68,718.84,64
+2025-09,Imobiliárias,50,1708.41,44
+2025-09,Software houses,48,637.65,39
+2025-09,E-commerces B2B,80,823.39,83
+2025-10,Agências de marketing,55,1759.78,53
+2025-10,Consultorias,76,1061.02,66
+2025-10,Distribuidoras B2B,55,1298.33,46
+2025-10,Escolas/edtechs locais,69,1435.93,62
+2025-10,Clínicas e serviços de saúde,66,913.9,70
+2025-10,Imobiliárias,53,1652.55,63
+2025-10,Software houses,56,1704.34,46
+2025-10,E-commerces B2B,82,1504.55,80
+2025-11,Agências de marketing,49,1154.93,55
+2025-11,Consultorias,56,1274.04,60
+2025-11,Distribuidoras B2B,52,1567.36,43
+2025-11,Escolas/edtechs locais,48,1310.11,44
+2025-11,Clínicas e serviços de saúde,57,707.01,60
+2025-11,Imobiliárias,47,1002.98,48
+2025-11,Software houses,49,1295.26,55
+2025-11,E-commerces B2B,72,1676.48,73
+2025-12,Agências de marketing,34,1449.03,32
+2025-12,Consultorias,46,1606.03,47
+2025-12,Distribuidoras B2B,35,886.26,29
+2025-12,Escolas/edtechs locais,41,1680.1,31
+2025-12,Clínicas e serviços de saúde,43,1699.3,52
+2025-12,Imobiliárias,30,1656.01,35
+2025-12,Software houses,31,805.85,26
+2025-12,E-commerces B2B,46,741.53,43
+2026-01,Agências de marketing,33,1317.84,37
+2026-01,Consultorias,43,1676.84,43
+2026-01,Distribuidoras B2B,34,1619.0,34
+2026-01,Escolas/edtechs locais,42,1292.46,45
+2026-01,Clínicas e serviços de saúde,42,822.15,49
+2026-01,Imobiliárias,32,853.67,32
+2026-01,Software houses,28,620.4,35
+2026-01,E-commerces B2B,43,1324.93,34
+2026-02,Agências de marketing,41,884.45,48
+2026-02,Consultorias,57,1060.45,50
+2026-02,Distribuidoras B2B,47,505.38,45
+2026-02,Escolas/edtechs locais,52,569.02,55
+2026-02,Clínicas e serviços de saúde,50,1108.29,52
+2026-02,Imobiliárias,43,1123.94,39
+2026-02,Software houses,49,1286.62,49
+2026-02,E-commerces B2B,69,577.08,59
+2026-03,Agências de marketing,51,524.78,42
+2026-03,Consultorias,72,1682.01,77
+2026-03,Distribuidoras B2B,64,1063.15,66
+2026-03,Escolas/edtechs locais,59,1796.34,49
+2026-03,Clínicas e serviços de saúde,61,1076.0,68
+2026-03,Imobiliárias,57,1249.07,59
+2026-03,Software houses,54,961.09,49
+2026-03,E-commerces B2B,79,1379.27,88
+2026-04,Agências de marketing,51,1497.25,61
+2026-04,Consultorias,68,670.86,65
+2026-04,Distribuidoras B2B,61,620.78,67
+2026-04,Escolas/edtechs locais,64,692.77,56
+2026-04,Clínicas e serviços de saúde,67,677.51,59
+2026-04,Imobiliárias,51,531.85,41
+2026-04,Software houses,56,794.52,46
+2026-04,E-commerces B2B,77,924.29,75
+2026-05,Agências de marketing,56,1066.5,56
+2026-05,Consultorias,71,1102.76,67
+2026-05,Distribuidoras B2B,64,1399.63,68
+2026-05,Escolas/edtechs locais,63,1544.67,61
+2026-05,Clínicas e serviços de saúde,61,1766.39,64
+2026-05,Imobiliárias,55,841.67,61
+2026-05,Software houses,48,906.08,54
+2026-05,E-commerces B2B,84,1081.26,87
+2026-06,Agências de marketing,47,1746.31,53
+2026-06,Consultorias,55,592.73,45
+2026-06,Distribuidoras B2B,53,1055.98,48
+2026-06,Escolas/edtechs locais,50,1143.9,46
+2026-06,Clínicas e serviços de saúde,55,1737.87,52
+2026-06,Imobiliárias,44,1084.34,48
+2026-06,Software houses,40,599.22,40
+2026-06,E-commerces B2B,63,1356.47,72

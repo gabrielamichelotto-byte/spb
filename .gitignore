@@ -1,0 +1,17 @@
+# Segredos — nunca vão pro repositório
+.streamlit/secrets.toml
+
+# Notas internas de trabalho (bastidores)
+CLAUDE.md
+GUIA_EXECUCAO.md
+LINKEDIN.md
+plans/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db

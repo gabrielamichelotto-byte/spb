@@ -1,0 +1,152 @@
+rodada_id,semana_inicio,segmento_foco,leads_alvo_encontrados,leads_verificados,leads_convertidos_funil
+W-001,2023-05-22,Clínicas e serviços de saúde,16,8,2
+W-002,2023-06-05,Agências de marketing,19,8,1
+W-003,2023-06-26,Consultorias,14,7,1
+W-004,2023-07-03,Clínicas e serviços de saúde,16,8,3
+W-005,2023-07-10,E-commerces B2B,21,13,8
+W-006,2023-07-17,Agências de marketing,17,6,4
+W-007,2023-07-24,Agências de marketing,23,12,5
+W-008,2023-07-31,Clínicas e serviços de saúde,15,9,4
+W-009,2023-08-07,E-commerces B2B,19,7,5
+W-010,2023-08-14,Clínicas e serviços de saúde,18,12,6
+W-011,2023-08-21,Imobiliárias,17,10,4
+W-012,2023-09-04,Consultorias,16,5,2
+W-013,2023-09-11,Clínicas e serviços de saúde,19,7,5
+W-014,2023-09-18,Consultorias,14,7,1
+W-015,2023-09-25,Clínicas e serviços de saúde,17,10,6
+W-016,2023-10-02,E-commerces B2B,15,10,7
+W-017,2023-10-09,Distribuidoras B2B,20,11,5
+W-018,2023-10-16,Clínicas e serviços de saúde,22,11,5
+W-019,2023-10-23,Escolas/edtechs locais,11,8,1
+W-020,2023-10-30,Consultorias,16,10,3
+W-021,2023-11-06,Escolas/edtechs locais,9,6,2
+W-022,2023-11-13,Escolas/edtechs locais,15,5,2
+W-023,2023-11-20,Imobiliárias,13,5,2
+W-024,2023-11-27,Agências de marketing,14,9,3
+W-025,2023-12-04,Agências de marketing,8,4,1
+W-026,2023-12-11,Clínicas e serviços de saúde,19,7,5
+W-027,2023-12-18,Software houses,18,10,3
+W-028,2023-12-25,Clínicas e serviços de saúde,18,10,3
+W-029,2024-01-01,Software houses,15,7,3
+W-030,2024-01-08,Imobiliárias,8,5,3
+W-031,2024-01-15,Escolas/edtechs locais,24,13,6
+W-032,2024-01-22,Agências de marketing,22,12,4
+W-033,2024-01-29,Escolas/edtechs locais,19,9,1
+W-034,2024-02-05,Agências de marketing,12,5,2
+W-035,2024-02-12,E-commerces B2B,19,9,6
+W-036,2024-02-19,Clínicas e serviços de saúde,20,12,6
+W-037,2024-02-26,Imobiliárias,16,6,1
+W-038,2024-03-04,Software houses,21,12,7
+W-039,2024-03-11,E-commerces B2B,14,9,6
+W-040,2024-03-18,Distribuidoras B2B,16,9,1
+W-041,2024-03-25,Clínicas e serviços de saúde,19,8,3
+W-042,2024-04-01,Clínicas e serviços de saúde,15,6,2
+W-043,2024-04-08,Software houses,20,10,2
+W-044,2024-04-15,Escolas/edtechs locais,13,10,2
+W-045,2024-04-22,Distribuidoras B2B,12,6,4
+W-046,2024-04-29,Consultorias,8,5,2
+W-047,2024-05-06,Software houses,16,10,6
+W-048,2024-05-13,Clínicas e serviços de saúde,17,7,4
+W-049,2024-05-20,Distribuidoras B2B,14,9,1
+W-050,2024-05-27,Escolas/edtechs locais,18,10,2
+W-051,2024-06-03,Imobiliárias,18,9,2
+W-052,2024-06-10,Clínicas e serviços de saúde,11,8,3
+W-053,2024-06-17,Imobiliárias,10,7,5
+W-054,2024-06-24,Clínicas e serviços de saúde,12,6,2
+W-055,2024-07-01,E-commerces B2B,17,9,4
+W-056,2024-07-08,Imobiliárias,17,5,2
+W-057,2024-07-15,Distribuidoras B2B,15,7,2
+W-058,2024-07-22,Escolas/edtechs locais,18,8,1
+W-059,2024-08-05,Imobiliárias,15,11,4
+W-060,2024-08-12,Imobiliárias,16,7,3
+W-061,2024-08-19,Escolas/edtechs locais,21,10,3
+W-062,2024-09-02,Agências de marketing,18,8,5
+W-063,2024-09-09,Escolas/edtechs locais,15,9,2
+W-064,2024-09-16,Distribuidoras B2B,21,10,3
+W-065,2024-09-23,Agências de marketing,13,7,5
+W-066,2024-09-30,Escolas/edtechs locais,15,10,2
+W-067,2024-10-14,E-commerces B2B,20,13,6
+W-068,2024-10-21,Distribuidoras B2B,16,5,3
+W-069,2024-10-28,Agências de marketing,16,4,2
+W-070,2024-11-04,Agências de marketing,25,14,6
+W-071,2024-11-11,Agências de marketing,12,6,2
+W-072,2024-11-18,Imobiliárias,15,11,3
+W-073,2024-11-25,Software houses,18,10,4
+W-074,2024-12-09,Distribuidoras B2B,15,10,2
+W-075,2024-12-16,E-commerces B2B,17,6,1
+W-076,2024-12-30,Agências de marketing,15,4,2
+W-077,2025-01-06,Imobiliárias,23,11,4
+W-078,2025-01-20,Agências de marketing,22,10,4
+W-079,2025-01-27,Escolas/edtechs locais,17,12,4
+W-080,2025-02-03,Distribuidoras B2B,22,11,8
+W-081,2025-02-10,Escolas/edtechs locais,19,10,8
+W-082,2025-02-17,Imobiliárias,17,11,7
+W-083,2025-02-24,Consultorias,16,12,7
+W-084,2025-03-03,Clínicas e serviços de saúde,26,16,10
+W-085,2025-03-10,Software houses,21,9,4
+W-086,2025-03-17,Agências de marketing,11,8,5
+W-087,2025-03-24,Clínicas e serviços de saúde,12,8,6
+W-088,2025-03-31,Distribuidoras B2B,22,13,10
+W-089,2025-04-07,Escolas/edtechs locais,17,12,7
+W-090,2025-04-14,Distribuidoras B2B,25,16,10
+W-091,2025-04-21,Software houses,25,15,8
+W-092,2025-04-28,Escolas/edtechs locais,16,9,3
+W-093,2025-05-05,E-commerces B2B,16,11,6
+W-094,2025-05-12,Consultorias,21,11,8
+W-095,2025-05-19,E-commerces B2B,20,10,7
+W-096,2025-05-26,Clínicas e serviços de saúde,18,15,7
+W-097,2025-06-02,Escolas/edtechs locais,17,8,5
+W-098,2025-06-09,Consultorias,16,12,10
+W-099,2025-06-16,Escolas/edtechs locais,21,16,8
+W-100,2025-06-23,E-commerces B2B,23,15,9
+W-101,2025-06-30,Imobiliárias,19,7,4
+W-102,2025-07-07,Consultorias,14,8,5
+W-103,2025-07-14,Software houses,19,14,8
+W-104,2025-07-21,E-commerces B2B,22,11,4
+W-105,2025-07-28,Imobiliárias,17,6,1
+W-106,2025-08-04,Distribuidoras B2B,19,9,2
+W-107,2025-08-11,Escolas/edtechs locais,14,6,2
+W-108,2025-08-25,Software houses,14,9,3
+W-109,2025-09-01,Imobiliárias,20,16,13
+W-110,2025-09-08,Consultorias,19,8,6
+W-111,2025-09-15,Agências de marketing,20,10,8
+W-112,2025-09-22,E-commerces B2B,27,16,10
+W-113,2025-09-29,Imobiliárias,22,15,8
+W-114,2025-10-06,Consultorias,22,14,12
+W-115,2025-10-13,Clínicas e serviços de saúde,17,13,9
+W-116,2025-10-20,Software houses,22,18,11
+W-117,2025-10-27,Agências de marketing,17,5,3
+W-118,2025-11-03,Escolas/edtechs locais,27,17,15
+W-119,2025-11-10,Imobiliárias,22,12,9
+W-120,2025-11-17,Distribuidoras B2B,18,11,9
+W-121,2025-11-24,Agências de marketing,26,16,12
+W-122,2025-12-01,Clínicas e serviços de saúde,32,25,18
+W-123,2025-12-08,Clínicas e serviços de saúde,40,29,21
+W-124,2025-12-15,Agências de marketing,38,27,21
+W-125,2025-12-22,Agências de marketing,33,21,18
+W-126,2025-12-29,Escolas/edtechs locais,13,10,7
+W-127,2026-01-05,Imobiliárias,37,27,25
+W-128,2026-01-12,Software houses,26,14,11
+W-129,2026-01-19,Distribuidoras B2B,44,34,27
+W-130,2026-01-26,Escolas/edtechs locais,22,15,13
+W-131,2026-02-02,Clínicas e serviços de saúde,33,22,14
+W-132,2026-02-09,Agências de marketing,31,25,17
+W-133,2026-02-16,Software houses,24,17,13
+W-134,2026-02-23,Imobiliárias,41,30,22
+W-135,2026-03-02,Agências de marketing,28,23,15
+W-136,2026-03-09,Escolas/edtechs locais,36,27,19
+W-137,2026-03-16,Agências de marketing,39,31,24
+W-138,2026-03-23,Distribuidoras B2B,38,30,23
+W-139,2026-03-30,E-commerces B2B,32,21,15
+W-140,2026-04-06,E-commerces B2B,30,20,15
+W-141,2026-04-13,Software houses,19,14,12
+W-142,2026-04-20,E-commerces B2B,42,36,29
+W-143,2026-04-27,Consultorias,48,36,30
+W-144,2026-05-04,Consultorias,60,53,48
+W-145,2026-05-11,Clínicas e serviços de saúde,48,38,34
+W-146,2026-05-18,Distribuidoras B2B,55,48,44
+W-147,2026-05-25,Distribuidoras B2B,36,30,28
+W-148,2026-06-01,Imobiliárias,60,57,50
+W-149,2026-06-08,Distribuidoras B2B,72,60,58
+W-150,2026-06-15,Escolas/edtechs locais,62,58,56
+W-151,2026-06-22,E-commerces B2B,67,62,58
