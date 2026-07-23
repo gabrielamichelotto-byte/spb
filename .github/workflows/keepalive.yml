@@ -1,0 +1,19 @@
+name: keep-alive
+
+# Mantém o app acordado no Streamlit Cloud pingando a URL de tempos em tempos.
+# Roda nos servidores do GitHub (grátis) — não depende do PC ligado.
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # a cada 10 minutos
+  workflow_dispatch:          # permite rodar na mão pelo painel do GitHub
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping do app
+        run: |
+          curl -sS -L --max-time 40 \
+            "https://spb-projeto.streamlit.app/" -o /dev/null || true
+          echo "Ping enviado em $(date -u)"
