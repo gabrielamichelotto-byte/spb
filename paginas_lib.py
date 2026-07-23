@@ -15,6 +15,28 @@ from i18n import t
 BASE = Path(__file__).parent
 ASSETS = BASE / "assets"
 
+
+def _marca_data_uri():
+    """Lê a marca d'água, reduz e devolve como data URI (leve, embutido)."""
+    import base64
+    import io
+    arq = ASSETS / "marcadagua.png"
+    if not arq.exists():
+        return ""
+    try:
+        from PIL import Image
+        img = Image.open(arq).convert("RGBA")
+        img.thumbnail((360, 360))
+        buf = io.BytesIO()
+        img.save(buf, format="PNG", optimize=True)
+        dados = buf.getvalue()
+    except Exception:
+        dados = arq.read_bytes()
+    return "data:image/png;base64," + base64.b64encode(dados).decode()
+
+
+MARCA_URI = _marca_data_uri()
+
 # ---------- Cores (NÃO alterar sem revalidar no script da skill dataviz) ----------
 CREME = "#F5EFE6"
 CREME_2 = "#EFE6D8"        # cards / sidebar
@@ -79,10 +101,10 @@ def preparar_pagina(chave_titulo):
                  horizontal=True,
                  format_func=lambda x: "Português" if x == "pt" else "English")
     st.markdown(_CSS, unsafe_allow_html=True)
-    # marca d'água translúcida fixa (assinatura / "registro") em toda página
-    st.markdown(
-        "<div class='spb-marca'>Gabriela Michelotto"
-        "<small>portfólio · 2026</small></div>", unsafe_allow_html=True)
+    # marca d'água translúcida fixa (imagem da Gabriela) em toda página
+    if MARCA_URI:
+        st.markdown(f"<img class='spb-marca' src='{MARCA_URI}' alt=''>",
+                    unsafe_allow_html=True)
     st.markdown(f"<h1 class='spb-titulo'>{t(chave_titulo)}</h1>",
                 unsafe_allow_html=True)
     sub = t(chave_titulo + "_sub")
@@ -96,13 +118,9 @@ _CSS = f"""<style>
 html, body, [class*="css"] {{ font-family: {FONTE}; }}
 .stApp {{ background-color: {CREME}; }}
 div[data-testid="stAppViewBlockContainer"] {{ max-width: 1180px; margin: 0 auto; }}
-.spb-marca {{ position: fixed; bottom: 12px; right: 20px; z-index: 999;
-  font-family: {FONTE_ASSINATURA}; font-size: 1.5rem; font-weight: 700;
-  color: {ESPRESSO}; opacity: .22; pointer-events: none; user-select: none;
-  text-align: right; line-height: 1; }}
-.spb-marca small {{ display: block; font-family: {FONTE}; font-weight: 500;
-  font-size: .52rem; letter-spacing: .12em; text-transform: uppercase;
-  opacity: .9; margin-top: 2px; }}
+img.spb-marca {{ position: fixed; bottom: 16px; right: 20px; z-index: 999;
+  width: 130px; height: auto; opacity: .18; pointer-events: none;
+  user-select: none; }}
 h1.spb-titulo {{ font-family: {FONTE_ASSINATURA}; color: {ESPRESSO};
   font-weight: 700; font-size: 3rem; line-height: 1.1; text-align: center;
   margin: .3rem 0 0; }}
