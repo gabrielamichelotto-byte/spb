@@ -107,11 +107,18 @@ grafico(fig_funil,
         altura=340)
 conv_total = valores_nat[-1] / valores_nat[0]
 tot_leads = f"{valores_nat[0]:,}".replace(",", ".")
+# mesma definição de win rate do KPI da pág. 3 (ganhos / propostas fechadas)
+win_rate = consultar(
+    "SELECT AVG(resultado='ganho')*1.0 v FROM fato_oportunidade "
+    "WHERE data_proposta IS NOT NULL AND COALESCE(resultado,'')!=''"
+).iloc[0, 0]
 insight(
-    f"De cada 100 leads, ~{conv_total*100:.0f} viram cliente "
-    f"({tot_leads} leads → {valores_nat[-1]} ganhos)." if not en else
-    f"About {conv_total*100:.0f} of every 100 leads become customers "
-    f"({tot_leads} leads → {valores_nat[-1]} won).")
+    f"~{conv_total*100:.0f} em cada 100 leads viram cliente — normal em B2B, "
+    f"onde o topo filtra muito. A força está adiante: das propostas "
+    f"enviadas, {win_rate*100:.0f}% fecham." if not en else
+    f"~{conv_total*100:.0f} of every 100 leads become customers — normal in "
+    f"B2B, where the top filters hard. The strength is downstream: of the "
+    f"proposals sent, {win_rate*100:.0f}% close.")
 
 if not en:
     legenda([
