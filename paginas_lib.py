@@ -79,6 +79,10 @@ def preparar_pagina(chave_titulo):
                  horizontal=True,
                  format_func=lambda x: "Português" if x == "pt" else "English")
     st.markdown(_CSS, unsafe_allow_html=True)
+    # marca d'água translúcida fixa (assinatura / "registro") em toda página
+    st.markdown(
+        "<div class='spb-marca'>Gabriela Michelotto"
+        "<small>portfólio · 2026</small></div>", unsafe_allow_html=True)
     st.markdown(f"<h1 class='spb-titulo'>{t(chave_titulo)}</h1>",
                 unsafe_allow_html=True)
     sub = t(chave_titulo + "_sub")
@@ -92,6 +96,13 @@ _CSS = f"""<style>
 html, body, [class*="css"] {{ font-family: {FONTE}; }}
 .stApp {{ background-color: {CREME}; }}
 div[data-testid="stAppViewBlockContainer"] {{ max-width: 1180px; margin: 0 auto; }}
+.spb-marca {{ position: fixed; bottom: 12px; right: 20px; z-index: 999;
+  font-family: {FONTE_ASSINATURA}; font-size: 1.5rem; font-weight: 700;
+  color: {ESPRESSO}; opacity: .22; pointer-events: none; user-select: none;
+  text-align: right; line-height: 1; }}
+.spb-marca small {{ display: block; font-family: {FONTE}; font-weight: 500;
+  font-size: .52rem; letter-spacing: .12em; text-transform: uppercase;
+  opacity: .9; margin-top: 2px; }}
 h1.spb-titulo {{ font-family: {FONTE_ASSINATURA}; color: {ESPRESSO};
   font-weight: 700; font-size: 3rem; line-height: 1.1; text-align: center;
   margin: .3rem 0 0; }}
