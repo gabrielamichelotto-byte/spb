@@ -1,19 +1,31 @@
 name: keep-alive
 
-# Mantém o app acordado no Streamlit Cloud pingando a URL de tempos em tempos.
-# Roda nos servidores do GitHub (grátis) — não depende do PC ligado.
+# Acorda o app no Streamlit Cloud abrindo a página num navegador de verdade
+# (HTTP simples não conta como visita). Roda nos servidores do GitHub.
 
 on:
   schedule:
-    - cron: "*/10 * * * *"   # a cada 10 minutos
-  workflow_dispatch:          # permite rodar na mão pelo painel do GitHub
+    - cron: "0 */2 * * *"   # a cada 2 horas
+  workflow_dispatch:         # permite rodar na mão pelo painel do GitHub
 
 jobs:
-  ping:
+  keep-alive:
     runs-on: ubuntu-latest
     steps:
-      - name: Ping do app
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Playwright
         run: |
-          curl -sS -L --max-time 40 \
-            "https://spb-projeto.streamlit.app/" -o /dev/null || true
-          echo "Ping enviado em $(date -u)"
+          pip install playwright
+          python -m playwright install chromium
+
+      - name: Visit and wake SPB app
+        run: python .github/scripts/keep_alive.py
+        env:
+          APP_URL: "https://spb-projeto.streamlit.app/"
