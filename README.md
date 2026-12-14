@@ -1,3 +1,21 @@
+# Success Proposal Business — Revenue Operations Analytics
+
+**English overview | Synthetic B2B SaaS case study**
+
+A revenue operations portfolio project that connects pipeline analysis with commercial decisions. The fictional company has 18 months of generated history and domestic and international accounts.
+
+- **Revenue analytics:** MRR, ARR, NRR and the monthly revenue bridge.
+- **Sales operations:** stage conversion, first-touch SLA, pipeline coverage, deal aging and win/loss analysis.
+- **Decision support:** rule-based recovery scenarios, next-step recommendations and estimated recoverable recurring revenue.
+- **Technical workflow:** Python data generation and ETL → SQLite dimensional model → bilingual Streamlit and Plotly application, with documented DAX measures.
+- **Validation:** independent KPI audit scripts and reproducible synthetic data.
+
+[ETL source](etl_pipeline.py) · [Scenario model](modelo_whatif.py) · [Dashboard pages](pages/) · [KPI audit](auditoria_etapa3_kpis.py) · [DAX measures](powerbi/MEDIDAS_DAX.md)
+
+This is a simulated case study, not a claim of actual SaaS revenue or measured business impact. The original Portuguese documentation and setup instructions follow.
+
+---
+
 # Success Proposal Business — Painel de RevOps
 
 RevOps Analytics Dashboard focused on pipeline visibility, sales performance
